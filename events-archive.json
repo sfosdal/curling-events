@@ -7287,6 +7287,188 @@
     49.9795,
     -97.0148
    ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "CK Cup — Duluth, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "Duluth, MN",
+   "geo": [
+    46.7838,
+    -92.1053
+   ]
+  },
+  {
+   "venue": "World Curling",
+   "title": "World Wheelchair-B Curling Championship 2026 — Lohja",
+   "url": "https://results.worldcurling.org/Championship/Year/2026",
+   "type": "sports",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "Lohja",
+   "geo": [
+    60.2512,
+    24.0677
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Challenge de Curling Desjardins Charlevoix — Clermont, Quebec",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9418",
+   "type": "sports",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "Clermont, Quebec",
+   "geo": [
+    47.6945,
+    -70.2262
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "King Cash Spiel — Maple Ridge, British Columbia",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9684",
+   "type": "sports",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "Maple Ridge, British Columbia",
+   "geo": [
+    49.2197,
+    -122.5997
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Original 16 Broomstacker — Wadena, Saskatchewan",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9727",
+   "type": "sports",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "Wadena, Saskatchewan",
+   "geo": [
+    51.9439,
+    -103.8023
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Watrous SCT Women's Event — Watrous, Saskatchewan",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9721",
+   "type": "sports",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "Watrous, Saskatchewan",
+   "geo": [
+    51.6751,
+    -105.4655
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Gateway Granite Classic — North Bay, Ontario",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9656",
+   "type": "sports",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "North Bay, Ontario",
+   "geo": [
+    46.3092,
+    -79.4608
+   ]
+  },
+  {
+   "venue": "World Tour",
+   "title": "Italian Mixed Doubles Championship — Pinerolo, Italy",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9861",
+   "type": "sports",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "Pinerolo, Italy",
+   "geo": [
+    44.8873,
+    7.3319
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Mixed Doubles Super Series — East St. Paul, Manitoba",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9560",
+   "type": "sports",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "East St. Paul, Manitoba",
+   "geo": [
+    49.9795,
+    -97.0148
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Southwestern Ontario Doubles — Forest, Ontario",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9583",
+   "type": "sports",
+   "date": "2026-11-27",
+   "time": "",
+   "place": "Forest, Ontario",
+   "geo": [
+    43.1008,
+    -82.0003
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Beginner Level 1: Try Curling Black — Traverse City, Mi",
+   "date": "2026-11-27",
+   "time": "10:00",
+   "url": "https://tccurling.org/event/beginner-level-1-try-curling-black-friday-11-27-10am/",
+   "type": "expo",
+   "place": "Traverse City, MI",
+   "geo": [
+    44.7606,
+    -85.6166
+   ]
+  },
+  {
+   "venue": "Granite Curling Club",
+   "title": "Friends & Family Event",
+   "date": "2026-11-27",
+   "time": "11:30",
+   "url": "https://calendar.curlingseattle.org/",
+   "type": "community",
+   "place": "Seattle, WA",
+   "geo": [
+    47.7224,
+    -122.3447
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Beginner Level 1: Try Curling Black — Traverse City, Mi",
+   "date": "2026-11-27",
+   "time": "15:00",
+   "url": "https://tccurling.org/event/beginner-level-1-try-curling-black-friday-11-27-1pm/",
+   "type": "expo",
+   "place": "Traverse City, MI",
+   "geo": [
+    44.7606,
+    -85.6166
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Friday Drop In — Easton, MD",
+   "date": "2026-11-27",
+   "time": "18:30",
+   "url": "http://www.chesapeakecurling.org",
+   "type": "community",
+   "place": "Easton, MD",
+   "geo": [
+    38.7745,
+    -76.0763
+   ]
   }
  ]
 }
