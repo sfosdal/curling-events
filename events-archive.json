@@ -7469,6 +7469,222 @@
     38.7745,
     -76.0763
    ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "CK Cup — Duluth, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Duluth, MN",
+   "geo": [
+    46.7838,
+    -92.1053
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Superior Turkey Triples Bonspiel — Superior, WI",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Superior, WI",
+   "geo": [
+    46.7208,
+    -92.1041
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Frogtown Level 1 Instructor Course — Saint Paul, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "officials",
+   "date": "2026-11-28",
+   "time": ""
+  },
+  {
+   "venue": "World Curling",
+   "title": "World Wheelchair-B Curling Championship 2026 — Lohja",
+   "url": "https://results.worldcurling.org/Championship/Year/2026",
+   "type": "sports",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Lohja",
+   "geo": [
+    60.2512,
+    24.0677
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Challenge de Curling Desjardins Charlevoix — Clermont, Quebec",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9418",
+   "type": "sports",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Clermont, Quebec",
+   "geo": [
+    47.6945,
+    -70.2262
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "King Cash Spiel — Maple Ridge, British Columbia",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9684",
+   "type": "sports",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Maple Ridge, British Columbia",
+   "geo": [
+    49.2197,
+    -122.5997
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Original 16 Broomstacker — Wadena, Saskatchewan",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9727",
+   "type": "sports",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Wadena, Saskatchewan",
+   "geo": [
+    51.9439,
+    -103.8023
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Watrous SCT Women's Event — Watrous, Saskatchewan",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9721",
+   "type": "sports",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Watrous, Saskatchewan",
+   "geo": [
+    51.6751,
+    -105.4655
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Gateway Granite Classic — North Bay, Ontario",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9656",
+   "type": "sports",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "North Bay, Ontario",
+   "geo": [
+    46.3092,
+    -79.4608
+   ]
+  },
+  {
+   "venue": "World Tour",
+   "title": "Italian Mixed Doubles Championship — Pinerolo, Italy",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9861",
+   "type": "sports",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Pinerolo, Italy",
+   "geo": [
+    44.8873,
+    7.3319
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Mixed Doubles Super Series — East St. Paul, Manitoba",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9560",
+   "type": "sports",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "East St. Paul, Manitoba",
+   "geo": [
+    49.9795,
+    -97.0148
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Southwestern Ontario Doubles — Forest, Ontario",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9583",
+   "type": "sports",
+   "date": "2026-11-28",
+   "time": "",
+   "place": "Forest, Ontario",
+   "geo": [
+    43.1008,
+    -82.0003
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Our House is Your House Bonspiel — Whitesboro, NY",
+   "date": "2026-11-28",
+   "time": "",
+   "url": "http://www.uticacurlingclub.org/",
+   "type": "sports",
+   "place": "Whitesboro, NY",
+   "geo": [
+    43.1218,
+    -75.2911
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Fall Saturday Morning Doubles — Racine, WI",
+   "date": "2026-11-28",
+   "time": "08:00",
+   "url": "https://racinecurlingclub.com/event/fall-saturday-morning-doubles/2026-11-28/",
+   "type": "sports",
+   "place": "Racine, WI",
+   "geo": [
+    42.7314,
+    -87.7835
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Intro to Curling — Ferndale, MI",
+   "date": "2026-11-28",
+   "time": "09:00",
+   "url": "https://detroitcurlingclub.com/",
+   "type": "expo",
+   "place": "Ferndale, MI",
+   "geo": [
+    42.4606,
+    -83.1346
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl 1 — McKees Rocks, PA",
+   "date": "2026-11-28",
+   "time": "13:00",
+   "url": "https://www.pittsburghcurlingclub.com/",
+   "type": "expo",
+   "place": "McKees Rocks, PA",
+   "geo": [
+    40.4656,
+    -80.0656
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl — Laurel, MD",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "url": "https://curldc.org/",
+   "type": "expo",
+   "place": "Laurel, MD",
+   "geo": [
+    39.0984,
+    -76.8485
+   ]
   }
  ]
 }
