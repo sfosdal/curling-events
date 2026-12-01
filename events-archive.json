@@ -7828,6 +7828,58 @@
     43.105,
     -88.342
    ]
+  },
+  {
+   "venue": "World Curling",
+   "title": "World Wheelchair-B Curling Championship 2026 — Lohja",
+   "url": "https://results.worldcurling.org/Championship/Year/2026",
+   "type": "sports",
+   "date": "2026-11-30",
+   "time": "",
+   "place": "Lohja",
+   "geo": [
+    60.2512,
+    24.0677
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Fall Monday Night Doubles — Racine, WI",
+   "date": "2026-11-30",
+   "time": "18:00",
+   "url": "https://racinecurlingclub.com/event/fall-monday-night-doubles/2026-11-30/",
+   "type": "sports",
+   "place": "Racine, WI",
+   "geo": [
+    42.7314,
+    -87.7835
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Beginner League — Buffalo, NY",
+   "date": "2026-11-30",
+   "time": "20:00",
+   "url": "https://buffalocurlingclub.org/event/beginner-league/2026-11-30/",
+   "type": "expo",
+   "place": "Buffalo, NY",
+   "geo": [
+    42.8864,
+    -78.8781
+   ]
+  },
+  {
+   "venue": "Mountain & Southwest",
+   "title": "Learn to Curl (San Jose) — San Jose, CA",
+   "date": "2026-11-30",
+   "time": "20:45",
+   "url": "https://siliconvalleycurling.com/event/learn-to-curl-san-jose-2026-11-30/",
+   "type": "expo",
+   "place": "San Jose, CA",
+   "geo": [
+    37.3362,
+    -121.8906
+   ]
   }
  ]
 }
