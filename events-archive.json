@@ -7880,6 +7880,32 @@
     37.3362,
     -121.8906
    ]
+  },
+  {
+   "venue": "Grand Slam of Curling",
+   "title": "Goldline Open — Thunder Bay, Ontario",
+   "url": "https://www.thegrandslamofcurling.com/events/goldline-open-22",
+   "type": "sports",
+   "date": "2026-12-01",
+   "time": "",
+   "place": "Thunder Bay, Ontario",
+   "geo": [
+    48.4064,
+    -89.2598
+   ]
+  },
+  {
+   "venue": "Granite Curling Club",
+   "title": "Registration Opens for Winter Half Leagues (6 pm)",
+   "date": "2026-12-01",
+   "time": "18:00",
+   "url": "https://calendar.curlingseattle.org/",
+   "type": "community",
+   "place": "Seattle, WA",
+   "geo": [
+    47.7224,
+    -122.3447
+   ]
   }
  ]
 }
