@@ -7906,6 +7906,45 @@
     47.7224,
     -122.3447
    ]
+  },
+  {
+   "venue": "Grand Slam of Curling",
+   "title": "Goldline Open — Thunder Bay, Ontario",
+   "url": "https://www.thegrandslamofcurling.com/events/goldline-open-22",
+   "type": "sports",
+   "date": "2026-12-02",
+   "time": "",
+   "place": "Thunder Bay, Ontario",
+   "geo": [
+    48.4064,
+    -89.2598
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Fall Wednesday Night Veteran-Beginner — Racine, WI",
+   "date": "2026-12-02",
+   "time": "17:30",
+   "url": "https://racinecurlingclub.com/event/fall-wednesday-night-veteran-beginner/2026-12-02/",
+   "type": "expo",
+   "place": "Racine, WI",
+   "geo": [
+    42.7314,
+    -87.7835
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl — Rutland, VT",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://www.rutlandrocks.com/",
+   "type": "expo",
+   "place": "Rutland, VT",
+   "geo": [
+    43.6085,
+    -72.9725
+   ]
   }
  ]
 }
