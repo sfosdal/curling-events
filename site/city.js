@@ -226,6 +226,7 @@
 
   global.LQACity = {
     key: 'curling',
+    defaultPreset: 'default',
     name: 'Curling',
     site: 'https://curling.events/',
     userAgent: 'Mozilla/5.0 (compatible; curling-events/1.0; +https://curling.events/)',
