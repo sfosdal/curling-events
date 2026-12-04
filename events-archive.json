@@ -7945,6 +7945,149 @@
     43.6085,
     -72.9725
    ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Belfast Open Doubles — Belfast, ME",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "Belfast, ME",
+   "geo": [
+    44.4262,
+    -69.0065
+   ]
+  },
+  {
+   "venue": "South",
+   "title": "Fighting Hornet 5U — Charlotte, NC",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "Charlotte, NC",
+   "geo": [
+    35.2272,
+    -80.8431
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "The Founders — South Plainfield, NJ",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "South Plainfield, NJ",
+   "geo": [
+    40.5793,
+    -74.4115
+   ]
+  },
+  {
+   "venue": "Grand Slam of Curling",
+   "title": "Goldline Open — Thunder Bay, Ontario",
+   "url": "https://www.thegrandslamofcurling.com/events/goldline-open-22",
+   "type": "sports",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "Thunder Bay, Ontario",
+   "geo": [
+    48.4064,
+    -89.2598
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Cornwall Cup — Cornwall, PEI",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9696",
+   "type": "sports",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "Cornwall, PEI",
+   "geo": [
+    46.2275,
+    -63.2183
+   ]
+  },
+  {
+   "venue": "World Tour",
+   "title": "Uppsala Mixed Doubles — Uppsala, Sweden",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9807",
+   "type": "sports",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "Uppsala, Sweden",
+   "geo": [
+    59.8586,
+    17.6387
+   ]
+  },
+  {
+   "venue": "South",
+   "title": "Fighting Hornet 5 and Under — Charlotte, NC",
+   "url": "https://gncc.org/index.php/calendars/calendar/complete-calendar",
+   "type": "sports",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "Charlotte, NC",
+   "geo": [
+    35.2272,
+    -80.8431
+   ]
+  },
+  {
+   "venue": "South",
+   "title": "Fighting Hornet 5U Bonspiel — Charlotte, NC",
+   "date": "2026-12-03",
+   "time": "",
+   "url": "https://charlottecurling.com/index.php",
+   "type": "sports",
+   "place": "Charlotte, NC",
+   "geo": [
+    35.2272,
+    -80.8431
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Casual (Drop In) League — Buffalo, NY",
+   "date": "2026-12-03",
+   "time": "10:00",
+   "url": "https://buffalocurlingclub.org/event/casual-drop-in-league/2026-12-03/",
+   "type": "community",
+   "place": "Buffalo, NY",
+   "geo": [
+    42.8864,
+    -78.8781
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn-to-Curl - Pittsburgh Curling Club — McKees Rocks, PA",
+   "date": "2026-12-03",
+   "time": "16:00",
+   "url": "https://www.pittsburghcurlingclub.com/",
+   "type": "expo",
+   "place": "McKees Rocks, PA",
+   "geo": [
+    40.4656,
+    -80.0656
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Calder Conley Hurd Crawford Bonspiel — Whitesboro, NY",
+   "date": "2026-12-03",
+   "time": "18:30",
+   "url": "http://www.uticacurlingclub.org/",
+   "type": "sports",
+   "place": "Whitesboro, NY",
+   "geo": [
+    43.1218,
+    -75.2911
+   ]
   }
  ]
 }
