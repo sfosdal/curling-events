@@ -8051,6 +8051,19 @@
    ]
   },
   {
+   "venue": "Canada",
+   "title": "Cox & Palmer Invitational — Cornwall, PEI",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9696",
+   "type": "sports",
+   "date": "2026-12-03",
+   "time": "",
+   "place": "Cornwall, PEI",
+   "geo": [
+    46.2275,
+    -63.2183
+   ]
+  },
+  {
    "venue": "Northeast",
    "title": "Casual (Drop In) League — Buffalo, NY",
    "date": "2026-12-03",
@@ -8437,16 +8450,16 @@
    "type": "sports"
   },
   {
-   "venue": "Northeast",
-   "title": "RPI College Bonspiel — Schenectady, NY",
-   "url": "https://gncc.org/index.php/calendars/calendar/complete-calendar",
+   "venue": "Canada",
+   "title": "Cox & Palmer Invitational — Cornwall, PEI",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9696",
    "type": "sports",
    "date": "2026-12-04",
    "time": "",
-   "place": "Schenectady, NY",
+   "place": "Cornwall, PEI",
    "geo": [
-    42.8142,
-    -73.9396
+    46.2275,
+    -63.2183
    ]
   },
   {
