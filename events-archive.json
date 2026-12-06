@@ -8487,6 +8487,456 @@
     42.8864,
     -78.8781
    ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Belfast Open Doubles — Belfast, ME",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Belfast, ME",
+   "geo": [
+    44.4262,
+    -69.0065
+   ]
+  },
+  {
+   "venue": "South",
+   "title": "Fighting Hornet 5U — Charlotte, NC",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Charlotte, NC",
+   "geo": [
+    35.2272,
+    -80.8431
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "The Founders — South Plainfield, NJ",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "South Plainfield, NJ",
+   "geo": [
+    40.5793,
+    -74.4115
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Regional Showcase -- Coaching Level 3 — Lakeville, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "officials",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Lakeville, MN",
+   "geo": [
+    44.6501,
+    -93.2433
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "14th Annual Open Bonspiel — Brainerd, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Brainerd, MN",
+   "geo": [
+    46.358,
+    -94.2008
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Superhero Bonspiel — Galesville, WI",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Galesville, WI",
+   "geo": [
+    44.0828,
+    -91.3487
+   ]
+  },
+  {
+   "venue": "Mountain & Southwest",
+   "title": "Neon City Spiel — Las Vegas, NV",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Las Vegas, NV",
+   "geo": [
+    36.1674,
+    -115.1484
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Elizabeth Busche Junior Spiel — Duluth, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Duluth, MN",
+   "geo": [
+    46.7838,
+    -92.1053
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Superhero Buildspiel — Galesville, WI",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Galesville, WI",
+   "geo": [
+    44.0828,
+    -91.3487
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Beers of Columbus — Columbus, OH",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Columbus, OH",
+   "geo": [
+    39.9623,
+    -83.0007
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Frogtown’s Aurora Spiel — Saint Paul, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": ""
+  },
+  {
+   "venue": "Midwest",
+   "title": "Rice Lake College Spiel — Rice Lake, WI",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Rice Lake, WI",
+   "geo": [
+    45.5028,
+    -91.7334
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Red Cedar Rumble Mixed Doubles Spiel — Rice Lake, WI",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Rice Lake, WI",
+   "geo": [
+    45.5028,
+    -91.7334
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Des Moines Level 2 Officials Course — West Des Moines, IA",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "officials",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "West Des Moines, IA",
+   "geo": [
+    41.5644,
+    -93.7594
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Regional Showcase -- Over 25 — Lakeville, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "community",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Lakeville, MN",
+   "geo": [
+    44.6501,
+    -93.2433
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Regional Showcase -- Club Ice Tech Assessment — Lakeville, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "officials",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Lakeville, MN",
+   "geo": [
+    44.6501,
+    -93.2433
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Holly Hog — Appleton, WI",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Appleton, WI",
+   "geo": [
+    44.2614,
+    -88.407
+   ]
+  },
+  {
+   "venue": "Granite Curling Club",
+   "title": "The Nightmare Before Holiday Spiel",
+   "url": "https://curlingseattle.org/bonspiels?event=2026Holiday",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Seattle, WA",
+   "geo": [
+    47.7224,
+    -122.3447
+   ]
+  },
+  {
+   "venue": "Grand Slam of Curling",
+   "title": "Goldline Open — Thunder Bay, Ontario",
+   "url": "https://www.thegrandslamofcurling.com/events/goldline-open-22",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Thunder Bay, Ontario",
+   "geo": [
+    48.4064,
+    -89.2598
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Stu Sells Brantford NISSAN Classic — Brantford, Ontario",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9507",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Brantford, Ontario",
+   "geo": [
+    43.1408,
+    -80.2632
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Cox & Palmer Invitational — Cornwall, PEI",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9696",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Cornwall, PEI",
+   "geo": [
+    46.2275,
+    -63.2183
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Moose Jaw SaskTour Spiel — Moose Jaw, Saskatchewan",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9722",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Moose Jaw, Saskatchewan",
+   "geo": [
+    50.3967,
+    -105.5357
+   ]
+  },
+  {
+   "venue": "World Tour",
+   "title": "Uppsala Mixed Doubles — Uppsala, Sweden",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9807",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Uppsala, Sweden",
+   "geo": [
+    59.8586,
+    17.6387
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Montana's North Bay Mixed Doubles — North Bay, Ontario",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9552",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "North Bay, Ontario",
+   "geo": [
+    46.3092,
+    -79.4608
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Langley Mixed Doubles — Langley, British Columbia",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9681",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Langley, British Columbia",
+   "geo": [
+    49.1039,
+    -122.657
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "The Highland Games — Rochester, NY",
+   "url": "https://gncc.org/index.php/calendars/calendar/complete-calendar",
+   "type": "sports",
+   "date": "2026-12-05",
+   "time": "",
+   "place": "Rochester, NY",
+   "geo": [
+    43.1573,
+    -77.6152
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "5 & Under Bonspiel — Ferndale, MI",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://detroitcurlingclub.com/",
+   "type": "sports",
+   "place": "Ferndale, MI",
+   "geo": [
+    42.4606,
+    -83.1346
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Calder Conley Hurd Crawford Bonspiel — Whitesboro, NY",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "http://www.uticacurlingclub.org/",
+   "type": "sports",
+   "place": "Whitesboro, NY",
+   "geo": [
+    43.1218,
+    -75.2911
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "2027 Holly Hog Open Bonspiel (Canceled) — Appleton, WI",
+   "date": "2026-12-05",
+   "time": "",
+   "url": "https://appletoncurling.com/event/holly-hog-bonspiel-copy/",
+   "type": "sports",
+   "place": "Appleton, WI",
+   "geo": [
+    44.2614,
+    -88.407
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "5 & Under Bonspiel — Ferndale, MI",
+   "date": "2026-12-05",
+   "time": "08:00",
+   "url": "https://detroitcurlingclub.com/",
+   "type": "sports",
+   "place": "Ferndale, MI",
+   "geo": [
+    42.4606,
+    -83.1346
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Open curling for members — Rutland, VT",
+   "date": "2026-12-05",
+   "time": "08:00",
+   "url": "https://www.rutlandrocks.com/",
+   "type": "community",
+   "place": "Rutland, VT",
+   "geo": [
+    43.6085,
+    -72.9725
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Fall Saturday Morning Doubles — Racine, WI",
+   "date": "2026-12-05",
+   "time": "08:00",
+   "url": "https://racinecurlingclub.com/event/fall-saturday-morning-doubles/2026-12-05/",
+   "type": "sports",
+   "place": "Racine, WI",
+   "geo": [
+    42.7314,
+    -87.7835
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl 2 — McKees Rocks, PA",
+   "date": "2026-12-05",
+   "time": "09:30",
+   "url": "https://www.pittsburghcurlingclub.com/",
+   "type": "expo",
+   "place": "McKees Rocks, PA",
+   "geo": [
+    40.4656,
+    -80.0656
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl — Easton, MD",
+   "date": "2026-12-05",
+   "time": "12:00",
+   "url": "http://www.chesapeakecurling.org",
+   "type": "expo",
+   "place": "Easton, MD",
+   "geo": [
+    38.7745,
+    -76.0763
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl 1 — McKees Rocks, PA",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "url": "https://www.pittsburghcurlingclub.com/",
+   "type": "expo",
+   "place": "McKees Rocks, PA",
+   "geo": [
+    40.4656,
+    -80.0656
+   ]
   }
  ]
 }
