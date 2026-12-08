@@ -9309,6 +9309,45 @@
     42.8864,
     -78.8781
    ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Stu Sells Brantford NISSAN Classic — Brantford, Ontario",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9507",
+   "type": "sports",
+   "date": "2026-12-07",
+   "time": "",
+   "place": "Brantford, Ontario",
+   "geo": [
+    43.1408,
+    -80.2632
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Fall Monday Night Doubles — Racine, WI",
+   "date": "2026-12-07",
+   "time": "18:00",
+   "url": "https://racinecurlingclub.com/event/fall-monday-night-doubles/2026-12-07/",
+   "type": "sports",
+   "place": "Racine, WI",
+   "geo": [
+    42.7314,
+    -87.7835
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Beginner League — Buffalo, NY",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "url": "https://buffalocurlingclub.org/event/beginner-league/2026-12-07/",
+   "type": "expo",
+   "place": "Buffalo, NY",
+   "geo": [
+    42.8864,
+    -78.8781
+   ]
   }
  ]
 }
