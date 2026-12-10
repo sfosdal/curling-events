@@ -9361,6 +9361,58 @@
     60.2512,
     24.0677
    ]
+  },
+  {
+   "venue": "World Curling",
+   "title": "World Junior-B Curling Championships 2026 — Lohja",
+   "url": "https://results.worldcurling.org/Championship/Year/2026",
+   "type": "sports",
+   "date": "2026-12-09",
+   "time": "",
+   "place": "Lohja",
+   "geo": [
+    60.2512,
+    24.0677
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "AA high school Learn to Curl — Easton, MD",
+   "date": "2026-12-09",
+   "time": "09:30",
+   "url": "http://www.chesapeakecurling.org",
+   "type": "expo",
+   "place": "Easton, MD",
+   "geo": [
+    38.7745,
+    -76.0763
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn-to-Curl - EverLine Coatings and Services — McKees Rocks, PA",
+   "date": "2026-12-09",
+   "time": "10:00",
+   "url": "https://www.pittsburghcurlingclub.com/",
+   "type": "expo",
+   "place": "McKees Rocks, PA",
+   "geo": [
+    40.4656,
+    -80.0656
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Fall Wednesday Night Veteran-Beginner — Racine, WI",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "url": "https://racinecurlingclub.com/event/fall-wednesday-night-veteran-beginner/2026-12-09/",
+   "type": "expo",
+   "place": "Racine, WI",
+   "geo": [
+    42.7314,
+    -87.7835
+   ]
   }
  ]
 }
