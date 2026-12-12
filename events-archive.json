@@ -9486,6 +9486,212 @@
     43.1218,
     -75.2911
    ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Silver Belles — Wayland, MA",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Wayland, MA",
+   "geo": [
+    42.3632,
+    -71.3607
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Duluth Cash Spiel — Duluth, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Duluth, MN",
+   "geo": [
+    46.7838,
+    -92.1053
+   ]
+  },
+  {
+   "venue": "South",
+   "title": "Scruffy City Bonspiel — Knoxville, TN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Knoxville, TN",
+   "geo": [
+    35.9604,
+    -83.921
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Snowbelt U5 Showdown — Warrensville Heights, OH",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Warrensville Heights, OH",
+   "geo": [
+    41.4353,
+    -81.5148
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Jack McCann Men's Over 40 — Saint Paul, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": ""
+  },
+  {
+   "venue": "World Curling",
+   "title": "World Junior-B Curling Championships 2026 — Lohja",
+   "url": "https://results.worldcurling.org/Championship/Year/2026",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Lohja",
+   "geo": [
+    60.2512,
+    24.0677
+   ]
+  },
+  {
+   "venue": "World Tour",
+   "title": "Take-Out Trophy — Basel, Switzerland",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9677",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Basel, Switzerland",
+   "geo": [
+    47.5581,
+    7.5878
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "BC Men's Provincial Open Qualifier — Abbotsford, British Columbia",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9682",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Abbotsford, British Columbia",
+   "geo": [
+    49.0521,
+    -122.3295
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "BC Women's Provincial Open Qualifier — Abbotsford, British Columbia",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9683",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Abbotsford, British Columbia",
+   "geo": [
+    49.0521,
+    -122.3295
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Mixed Doubles Super Series — Ontario",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9561",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": ""
+  },
+  {
+   "venue": "Canada",
+   "title": "St. Marys Mixed Doubles — St. Marys, Ontario",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9553",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "St. Marys, Ontario",
+   "geo": [
+    43.2571,
+    -81.1409
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Cincinnati Mixed Doubles Cup — Cincinnati, OH",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9852",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Cincinnati, OH",
+   "geo": [
+    39.1013,
+    -84.5127
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "SaskTour Mixed Doubles: Grenfell — Saskatoon, Saskatchewan",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9725",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Saskatoon, Saskatchewan",
+   "geo": [
+    52.1318,
+    -106.6608
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Schenectady 10 & Under — Schenectady, NY",
+   "url": "https://gncc.org/index.php/calendars/calendar/complete-calendar",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Schenectady, NY",
+   "geo": [
+    42.8142,
+    -73.9396
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Silver Belles (Womens) — Wayland, MA",
+   "url": "https://gncc.org/index.php/calendars/calendar/complete-calendar",
+   "type": "sports",
+   "date": "2026-12-11",
+   "time": "",
+   "place": "Wayland, MA",
+   "geo": [
+    42.3632,
+    -71.3607
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "FMCC Open Spiel",
+   "date": "2026-12-11",
+   "time": "",
+   "url": "",
+   "type": "sports"
+  },
+  {
+   "venue": "Northeast",
+   "title": "2nd/4th Doubles League — Buffalo, NY",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "url": "https://buffalocurlingclub.org/event/2nd-4th-recreational-league-copy/2026-12-11/",
+   "type": "sports",
+   "place": "Buffalo, NY",
+   "geo": [
+    42.8864,
+    -78.8781
+   ]
   }
  ]
 }
