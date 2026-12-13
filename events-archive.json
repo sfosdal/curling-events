@@ -9692,6 +9692,295 @@
     42.8864,
     -78.8781
    ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Silver Belles — Wayland, MA",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Wayland, MA",
+   "geo": [
+    42.3632,
+    -71.3607
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Duluth Cash Spiel — Duluth, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Duluth, MN",
+   "geo": [
+    46.7838,
+    -92.1053
+   ]
+  },
+  {
+   "venue": "South",
+   "title": "Scruffy City Bonspiel — Knoxville, TN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Knoxville, TN",
+   "geo": [
+    35.9604,
+    -83.921
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Snowbelt U5 Showdown — Warrensville Heights, OH",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Warrensville Heights, OH",
+   "geo": [
+    41.4353,
+    -81.5148
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Jack McCann Men's Over 40 — Saint Paul, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": ""
+  },
+  {
+   "venue": "Midwest",
+   "title": "Holiday Funspiel — Lakeville, MN",
+   "url": "https://www.usacurling.org/bonspiel-calendar",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Lakeville, MN",
+   "geo": [
+    44.6501,
+    -93.2433
+   ]
+  },
+  {
+   "venue": "World Curling",
+   "title": "World Junior-B Curling Championships 2026 — Lohja",
+   "url": "https://results.worldcurling.org/Championship/Year/2026",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Lohja",
+   "geo": [
+    60.2512,
+    24.0677
+   ]
+  },
+  {
+   "venue": "World Tour",
+   "title": "Take-Out Trophy — Basel, Switzerland",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9677",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Basel, Switzerland",
+   "geo": [
+    47.5581,
+    7.5878
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "BC Men's Provincial Open Qualifier — Abbotsford, British Columbia",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9682",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Abbotsford, British Columbia",
+   "geo": [
+    49.0521,
+    -122.3295
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "BC Women's Provincial Open Qualifier — Abbotsford, British Columbia",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9683",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Abbotsford, British Columbia",
+   "geo": [
+    49.0521,
+    -122.3295
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Mixed Doubles Super Series — Ontario",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9561",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": ""
+  },
+  {
+   "venue": "Canada",
+   "title": "St. Marys Mixed Doubles — St. Marys, Ontario",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9553",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "St. Marys, Ontario",
+   "geo": [
+    43.2571,
+    -81.1409
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Cincinnati Mixed Doubles Cup — Cincinnati, OH",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9852",
+   "type": "sports",
+   "date": "2026-12-12",
+   "time": "",
+   "place": "Cincinnati, OH",
+   "geo": [
+    39.1013,
+    -84.5127
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Men's International Playdown — Ferndale, MI",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://detroitcurlingclub.com/",
+   "type": "sports",
+   "place": "Ferndale, MI",
+   "geo": [
+    42.4606,
+    -83.1346
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "North Shore Open Bonspiel — Two Harbors, MN",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://twoharborscurling.com/",
+   "type": "sports",
+   "place": "Two Harbors, MN",
+   "geo": [
+    47.0257,
+    -91.6731
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Murray Bonspiel — Whitesboro, NY",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "http://www.uticacurlingclub.org/",
+   "type": "sports",
+   "place": "Whitesboro, NY",
+   "geo": [
+    43.1218,
+    -75.2911
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Men's International Playdown — Ferndale, MI",
+   "date": "2026-12-12",
+   "time": "08:00",
+   "url": "https://detroitcurlingclub.com/",
+   "type": "sports",
+   "place": "Ferndale, MI",
+   "geo": [
+    42.4606,
+    -83.1346
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Fall Saturday Morning Doubles — Racine, WI",
+   "date": "2026-12-12",
+   "time": "08:00",
+   "url": "https://racinecurlingclub.com/event/fall-saturday-morning-doubles/2026-12-12/",
+   "type": "sports",
+   "place": "Racine, WI",
+   "geo": [
+    42.7314,
+    -87.7835
+   ]
+  },
+  {
+   "venue": "Granite Curling Club",
+   "title": "Family & Friends Event",
+   "date": "2026-12-12",
+   "time": "09:00",
+   "url": "https://calendar.curlingseattle.org/",
+   "type": "community",
+   "place": "Seattle, WA",
+   "geo": [
+    47.7224,
+    -122.3447
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Beginner Level 1: Try Curling — Traverse City, MI",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://tccurling.org/event/beginner-level-1-try-curling-sat-12-12-10am/",
+   "type": "expo",
+   "place": "Traverse City, MI",
+   "geo": [
+    44.7606,
+    -85.6166
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl — Easton, MD",
+   "date": "2026-12-12",
+   "time": "12:00",
+   "url": "http://www.chesapeakecurling.org",
+   "type": "expo",
+   "place": "Easton, MD",
+   "geo": [
+    38.7745,
+    -76.0763
+   ]
+  },
+  {
+   "venue": "South",
+   "title": "Saturday Learn to Curl – December 12 – Registration Full — Austin, TX",
+   "date": "2026-12-12",
+   "time": "14:15",
+   "url": "https://lonestarcurling.com/event/saturday-learn-to-curl-december-12/",
+   "type": "expo",
+   "place": "Austin, TX",
+   "geo": [
+    30.2649,
+    -97.7474
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl & Member Curling — Pittsfield, MA",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "http://www.curlberkshires.org/",
+   "type": "expo",
+   "place": "Pittsfield, MA",
+   "geo": [
+    42.4485,
+    -73.2541
+   ]
   }
  ]
 }
