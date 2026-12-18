@@ -39,7 +39,7 @@ import { createRequire } from 'node:module';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { stitch, simplify, clipPolyline, seaRings, signedArea, memberRings, pathOf, fmt } from './local-map-geom.mjs';
+import { stitch, simplify, clipPolyline, seaRings, signedArea, memberRings, pathOf, fmt, stayPlaces, STAY_KINDS } from './local-map-geom.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(here, '..');
@@ -206,7 +206,12 @@ if (M.kind === 'island') {
   const homeBox = M.home || (grewToLine ? roomsBox : null); // a frame grown to the line still opens on the rooms
   if (homeBox) { const [hs, hw, hn, he] = homeBox, a = px([hw, hn]), b = px([he, hs]); home = [a[0], a[1], b[0] - a[0], b[1] - a[1]].map(v => +fmt(v)); }
   ground = { sea: sea.rings.map(r => pathOf(r)), water: waterRings.map(r => pathOf(r)), roads: Object.fromEntries(Object.entries(roads).map(([c, d]) => [c, d.join('')])), boundary, labels: (M.labels || []).map(toLabel(px)), home,
-    credit: 'Shoreline, waters' + (M.boundary?.osm != null ? ', roads and the city line' : ' and roads') + ' © OpenStreetMap contributors, ODbL.' + (M.boundary?.credit ? ' ' + M.boundary.credit : '') };
+    credit: ['Shoreline', 'waters', 'roads', M.boundary?.osm != null && 'the city line', M.stay && 'places to stay'].filter(Boolean).join(', ').replace(/, ([^,]+)$/, ' and $1') + ' © OpenStreetMap contributors, ODbL.' + (M.boundary?.credit ? ' ' + M.boundary.credit : '') };
+  if (M.stay) {
+    const st = await overpass(`[out:json][timeout:180];nwr[tourism~"^(${STAY_KINDS.join('|')})$"](${bbox});out center tags;`);
+    ground.stay = stayPlaces(st.elements, px, { w: W, h: H });
+    console.log(`stay: ${ground.stay.length} places to stay with their own website (of ${st.elements.length} in the frame)`);
+  }
   console.log(`urban: ${coast.length} coast chain(s) → ${sea.rings.length} sea ring(s), ${waterRings.length} waters, roads ${Object.entries(roads).map(([c, d]) => c + ' ' + d.length).join(', ')}`);
 } else if (M.kind === 'world') {
   const [S, Wl, N, E] = M.bbox;

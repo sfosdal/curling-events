@@ -44,6 +44,10 @@
   // count, and a group's dot has the area of its venues' dots together (radius × √venues), so a dot's size says how many
   // venues it holds — never how busy one is. Nearby venues fold into one dot as soon as their dots would touch
   // ("close venues … collapse into one until you zoom in").
+  var stayOn = false; try { stayOn = localStorage.getItem('lqa-stay') === '1'; } catch (e) { stayOn = false; }
+  var STAY_KIND = { hotel: 'Hotel', motel: 'Motel', guest_house: 'Guest House', chalet: 'Chalet', hostel: 'Hostel', apartment: 'Apartment', camp_site: 'Campground' };
+  var BED = 'M4 6v13M4 15h16v4M20 15v-3a3 3 0 0 0-3-3h-6v6M6.5 11.5h2';
+  var STAY_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + BED + '"/></svg>';
   var DOT_R = 12, DOT_MAX = 4; // a lone venue's radius, in screen pixels; a group's at most DOT_MAX times it
   function el(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) if (attrs[k] != null) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
   function px(lat, lon) { var p = data.proj; if (p.kind === 'miller') return [(lon - p.cx) * p.s + p.w / 2, (p.my0 - 1.25 * Math.asinh(Math.tan(.8 * lat * Math.PI / 180)) * 180 / Math.PI) * p.s]; return [(lon - p.cx) * p.k * p.s + p.w / 2, (p.cy - lat) * p.s + p.h / 2]; } // a world ground is Miller cylindrical; a city's is flat
@@ -51,7 +55,7 @@
   function load() {
     if (data) return Promise.resolve(data);
     return fetch('local-map.json' + (version() ? '?v=' + version() : '')).then(function (r) { return r.json(); }).then(function (d) {
-      data = d; FRAME = { w: d.proj.w, h: d.proj.h };
+      data = d; FRAME = { w: d.proj.w, h: d.proj.h }; mountStay();
       svg.parentElement.style.setProperty('--lm-ar', FRAME.w / FRAME.h); // the frame takes the ground's shape
       if (!view) home(false);
       if (!(CITY.map && CITY.map.city)) return d;
@@ -290,6 +294,14 @@
         if (labelFree(x + dx, y + dy, L.name.length * tfs * .68, L.anchor)) { tx = el('text', { x: x + dx, y: y + dy, 'text-anchor': L.anchor, 'font-size': tfs, 'class': 'lm-town' }, svg); tx.textContent = L.name; }
       }
     });
+    if (stayOn && data.stay) data.stay.forEach(function (s, i) {
+      var x = s.xy[0], y = s.xy[1], h = 7 * u;
+      if (x < view.x - h || x > view.x + view.w + h || y < view.y - h || y > view.y + view.h + h) return;
+      var g = el('g', { 'class': 'lm-stay' + (openVenue === 'stay:' + i ? ' is-open' : ''), role: 'button', tabindex: '0', 'data-stay': i }, svg);
+      var st = el('title', {}, g); st.textContent = s.name + ' — ' + (STAY_KIND[s.kind] || 'Place to stay');
+      el('rect', { x: x - h, y: y - h, width: 2 * h, height: 2 * h, rx: 3 * u }, g);
+      el('path', { d: BED, transform: 'translate(' + (x - h * .8) + ' ' + (y - h * .8) + ') scale(' + (h * 1.6 / 24) + ')' }, g);
+    });
     pins.forEach(function (p) {
       if (Math.abs(p.x - p.ox) + Math.abs(p.y - p.oy) > 1.5 * u) el('path', { d: 'M' + p.ox + ' ' + p.oy + 'L' + p.x + ' ' + p.y, 'class': 'lm-leader' }, svg);
     });
@@ -310,7 +322,7 @@
     var cap = $('lmCaption'), own = keys.filter(function (v) { return (BY_PLACE ? t.geo[v] : VENUES[v]) && t.n[v]; }).length, ownAll = keys.length - CITY_ROOMS.length;  // on a places map (curling, tango) the pins are places, not VENUES keys — counting VENUES gave "0 of N places"
     var filteredOut = !total && ownAll > 0 && !!H.resetFilters && !(H.isDefaultView && H.isDefaultView()); // the filters leave nothing on the map (Steve, 2026-10-31: "#1, yes" — a whole map of hollow rings read as broken)
     if (cap) {
-      cap.firstElementChild.textContent = (filteredOut ? 'Nothing upcoming under these filters' : total + ' upcoming at ' + own + ' of ' + ownAll + ' places') + (CITY_ROOMS.length ? ' · ' + cityTotal + ' more across ' + (CITYMAP.city || 'the city') : '');
+      cap.firstElementChild.textContent = (filteredOut ? 'Nothing upcoming under these filters' : total + ' upcoming at ' + own + ' of ' + ownAll + ' places') + (CITY_ROOMS.length ? ' · ' + cityTotal + ' more across ' + (CITYMAP.city || 'the city') : '') + (stayOn && data.stay && data.stay.length ? ' · ' + data.stay.length + ' places to stay' : '');
       var rs = cap.querySelector('.lm-reset');
       if (filteredOut && !rs) { rs = document.createElement('button'); rs.type = 'button'; rs.className = 'lm-reset'; rs.textContent = 'Reset filters'; rs.addEventListener('click', function () { H.resetFilters(); }); cap.insertBefore(rs, cap.firstElementChild.nextSibling); }
       if (rs) rs.hidden = !filteredOut;
@@ -373,7 +385,7 @@
     stopGlide(); // a hand on the map takes over from a glide
     pts[e.pointerId] = { x: e.clientX, y: e.clientY }; svg.setPointerCapture(e.pointerId);
     var ids = Object.keys(pts);
-    if (ids.length === 1) drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y, moved: false, target: e.target.closest('.lm-pin') };
+    if (ids.length === 1) drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y, moved: false, target: e.target.closest('.lm-pin, .lm-stay') };
     else if (ids.length === 2) { var a = pts[ids[0]], b = pts[ids[1]]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), w: view.w, mx: (a.x + b.x) / 2, my: (a.y + b.y) / 2 }; drag = null; }
   });
   svg.addEventListener('pointermove', function (e) {
@@ -393,7 +405,7 @@
   });
   function up(e) {
     delete pts[e.pointerId];
-    if (drag && !drag.moved && drag.target) toggleVenue(drag.target.dataset.venue, drag.target);
+    if (drag && !drag.moved && drag.target) tapPin(drag.target);
     else if (drag && !drag.moved && !drag.target) closePop();
     if (drag && drag.moved) schedule(); // the labels re-fitted to the new frame
     drag = null; if (Object.keys(pts).length < 2) pinch = null; svg.classList.remove('is-dragging');
@@ -405,11 +417,12 @@
     zoomAt(e.clientX, e.clientY, Math.min(1.5, Math.max(1 / 1.5, f)));
   }, { passive: false });
   svg.addEventListener('dblclick', function (e) { e.preventDefault(); glideZoom(e.clientX, e.clientY, 2); });
-  svg.addEventListener('keydown', function (e) { var g = e.target.closest && e.target.closest('.lm-pin'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggleVenue(g.dataset.venue, g); } });
+  svg.addEventListener('keydown', function (e) { var g = e.target.closest && e.target.closest('.lm-pin, .lm-stay'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); tapPin(g); } });
+  function tapPin(g) { if (g.dataset.stay != null) stayCard(+g.dataset.stay, g); else toggleVenue(g.dataset.venue, g); }
   $('mapView').querySelector('.lm-zoom').addEventListener('click', function (e) {
     var b = e.target.closest('button[data-z]'); if (!b) return;
     var r = svg.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
-    if (b.dataset.z === 'in') glideZoom(cx, cy, 1.6); else if (b.dataset.z === 'out') glideZoom(cx, cy, 1 / 1.6); else if (b.dataset.z === 'me') locate(b); else if (b.dataset.z === 'cities' || b.dataset.z === 'hoods') switchCard(b.dataset.z, b); else { stopGlide(); closePop(); fit(); } // fit: the whole frame, out-of-town rooms included
+    if (b.dataset.z === 'in') glideZoom(cx, cy, 1.6); else if (b.dataset.z === 'out') glideZoom(cx, cy, 1 / 1.6); else if (b.dataset.z === 'me') locate(b); else if (b.dataset.z === 'cities' || b.dataset.z === 'hoods') switchCard(b.dataset.z, b); else if (b.dataset.z === 'stay') toggleStay(b); else { stopGlide(); closePop(); fit(); }
   });
 
   // ---- the visitor's own spot (Steve, 2026-10-25: "find my location") ----
@@ -544,7 +557,7 @@
   // ---- the pin's card ----
   function closePop() {
     var old = document.querySelector('.lm-pop'); if (old) old.remove();
-    openVenue = null; openSwitch = null; $('mapView').querySelectorAll('.lm-zoom [aria-expanded="true"]').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); }); svg.querySelectorAll('.lm-pin.is-open').forEach(function (g) { g.classList.remove('is-open'); });
+    openVenue = null; openSwitch = null; $('mapView').querySelectorAll('.lm-zoom [aria-expanded="true"]').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); }); svg.querySelectorAll('.lm-pin.is-open, .lm-stay.is-open').forEach(function (g) { g.classList.remove('is-open'); });
     document.removeEventListener('click', popOff, true); document.removeEventListener('keydown', popOff); window.removeEventListener('scroll', closePop);
   }
   function popOff(e) {
@@ -573,7 +586,7 @@
   }
   function placePop(pop, g) {
     if (window.matchMedia('(max-width: 640px)').matches) return; // a phone takes the sheet from the foot (styles.css); here the card sits beside the pin
-    var r = g.querySelector('circle:last-of-type').getBoundingClientRect(), vw = window.innerWidth, vh = window.innerHeight, w = Math.min(22 * 16, vw - 16);
+    var r = (g.querySelector('circle:last-of-type') || g).getBoundingClientRect(), vw = window.innerWidth, vh = window.innerHeight, w = Math.min(22 * 16, vw - 16);
     pop.style.width = w + 'px';
     var left = r.right + 10; if (left + w > vw - 8) left = r.left - 10 - w; if (left < 8) left = Math.max(8, Math.min(r.left, vw - w - 8));
     var foot = document.querySelector('footer'), floor = foot ? Math.min(vh, foot.getBoundingClientRect().top) : vh;
@@ -602,6 +615,29 @@
     var cityRoom = !VENUES[v] && CITYMAP && CITYMAP.venues[v], count = cityRoom ? (t.n[v] || 0) : list.length;
     if (count > 6) { var more = document.createElement('p'); more.className = 'lm-more'; if (cityRoom) { more.textContent = '+ ' + (count - 6) + ' more on '; var ml = document.createElement('a'); ml.href = CITYMAP.url; ml.target = '_blank'; ml.rel = 'noopener'; ml.textContent = CITYMAP.url.replace(/^https?:\/\//, '').replace(/\/$/, ''); more.appendChild(ml); } else more.textContent = '+ ' + (count - 6) + ' more in the list'; pop.appendChild(more); }
     var foot = venueFoot(v); if (foot) pop.appendChild(foot);
+    showPop(pop, g);
+  }
+  function mountStay() {
+    var col = $('mapView').querySelector('.lm-zoom'); if (!col || col.querySelector('[data-z="stay"]') || !(data && data.stay && data.stay.length)) return;
+    var b = document.createElement('button'); b.type = 'button'; b.dataset.z = 'stay'; b.title = 'Places to Stay'; b.setAttribute('aria-label', 'Places to Stay'); b.setAttribute('aria-pressed', stayOn ? 'true' : 'false'); b.innerHTML = STAY_ICON;
+    col.insertBefore(b, col.querySelector('[data-z="cities"]'));
+  }
+  function toggleStay(b) {
+    stayOn = !stayOn; b.setAttribute('aria-pressed', stayOn ? 'true' : 'false');
+    try { localStorage.setItem('lqa-stay', stayOn ? '1' : '0'); } catch (e) { e = null; }
+    if (!stayOn && openVenue && openVenue.indexOf('stay:') === 0) closePop();
+    render();
+  }
+  function stayCard(i, g) {
+    var s = data.stay[i], key = 'stay:' + i;
+    if (openVenue === key) { closePop(); return; }
+    H.closeDayPop(); closePop();
+    openVenue = key; g.classList.add('is-open');
+    var pop = document.createElement('div'); pop.className = 'mb-pop lm-pop lm-stay-pop'; pop.setAttribute('role', 'dialog');
+    popHead(pop, s.name, STAY_KIND[s.kind] || 'Place to stay');
+    var foot = document.createElement('div'); foot.className = 'lm-foot';
+    var a = document.createElement('a'); a.className = 'lm-site'; a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Website ↗';
+    foot.appendChild(a); pop.appendChild(foot);
     showPop(pop, g);
   }
   // a group's card: its venues one row each, biggest first, folded like a reddit thread — [+] opens a venue's
