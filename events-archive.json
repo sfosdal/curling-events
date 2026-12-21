@@ -10746,6 +10746,123 @@
     43.2234,
     -85.5514
    ]
+  },
+  {
+   "venue": "USA Curling Nationals",
+   "title": "US Open Men's & Women's Qualifier — Willmar, MN",
+   "url": "https://usacurling.sport80.com/public/events/254/entries/890?bl=locator",
+   "type": "sports",
+   "date": "2026-12-20",
+   "time": "",
+   "place": "Willmar, MN",
+   "geo": [
+    45.1219,
+    -95.0435
+   ]
+  },
+  {
+   "venue": "Grand Slam of Curling",
+   "title": "KIOTI Players' Cup — Kingston, Ontario",
+   "url": "https://www.thegrandslamofcurling.com/events/kioti-players-cup-23",
+   "type": "sports",
+   "date": "2026-12-20",
+   "time": "",
+   "place": "Kingston, Ontario",
+   "geo": [
+    44.3054,
+    -76.4284
+   ]
+  },
+  {
+   "venue": "World Curling",
+   "title": "World Junior-B Curling Championships 2026 — Lohja",
+   "url": "https://results.worldcurling.org/Championship/Year/2026",
+   "type": "sports",
+   "date": "2026-12-20",
+   "time": "",
+   "place": "Lohja",
+   "geo": [
+    60.2512,
+    24.0677
+   ]
+  },
+  {
+   "venue": "Canada",
+   "title": "Granite Helmet Cash Classic — Oromocto, New Brunswick",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9543",
+   "type": "sports",
+   "date": "2026-12-20",
+   "time": "",
+   "place": "Oromocto, New Brunswick",
+   "geo": [
+    45.8474,
+    -66.4712
+   ]
+  },
+  {
+   "venue": "World Tour",
+   "title": "Aberdeen Winter Classic — Aberdeen, Scotland",
+   "url": "https://www.curlingzone.com/event.php?view=Main&eventid=9673",
+   "type": "sports",
+   "date": "2026-12-20",
+   "time": "",
+   "place": "Aberdeen, Scotland",
+   "geo": [
+    57.1482,
+    -2.0928
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Utica Juniors — Whitesboro, NY",
+   "url": "https://gncc.org/index.php/calendars/calendar/complete-calendar",
+   "type": "sports",
+   "date": "2026-12-20",
+   "time": "",
+   "place": "Whitesboro, NY",
+   "geo": [
+    43.1218,
+    -75.2911
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Junior Bonspiel — Whitesboro, NY",
+   "date": "2026-12-20",
+   "time": "08:00",
+   "url": "http://www.uticacurlingclub.org/",
+   "type": "sports",
+   "place": "Whitesboro, NY",
+   "geo": [
+    43.1218,
+    -75.2911
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Try Curling — Warrensville Heights, OH",
+   "date": "2026-12-20",
+   "time": "10:00",
+   "url": "https://www.eventbrite.com/e/try-curling-tickets-1996346344657",
+   "type": "expo",
+   "place": "Warrensville Heights, OH",
+   "geo": [
+    41.4353,
+    -81.5148
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Open Doubles League — Hartland, WI",
+   "date": "2026-12-20",
+   "time": "11:30",
+   "url": "https://kmcurlingclub.com/event/open-doubles-league-2/2026-12-20/",
+   "type": "sports",
+   "place": "Hartland, WI",
+   "geo": [
+    43.105,
+    -88.342
+   ]
   }
  ]
 }
