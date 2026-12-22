@@ -10863,6 +10863,58 @@
     43.105,
     -88.342
    ]
+  },
+  {
+   "venue": "World Curling",
+   "title": "World Junior-B Curling Championships 2026 — Lohja",
+   "url": "https://results.worldcurling.org/Championship/Year/2026",
+   "type": "sports",
+   "date": "2026-12-21",
+   "time": "",
+   "place": "Lohja",
+   "geo": [
+    60.2512,
+    24.0677
+   ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn-to-Curl - jaynetomgeisler@gmail.com — McKees Rocks, PA",
+   "date": "2026-12-21",
+   "time": "11:00",
+   "url": "https://www.pittsburghcurlingclub.com/",
+   "type": "expo",
+   "place": "McKees Rocks, PA",
+   "geo": [
+    40.4656,
+    -80.0656
+   ]
+  },
+  {
+   "venue": "Granite Curling Club",
+   "title": "Group Event/Try Curling Availability",
+   "date": "2026-12-21",
+   "time": "18:00",
+   "url": "https://calendar.curlingseattle.org/",
+   "type": "expo",
+   "place": "Seattle, WA",
+   "geo": [
+    47.7224,
+    -122.3447
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Fall Monday Night Doubles — Racine, WI",
+   "date": "2026-12-21",
+   "time": "18:00",
+   "url": "https://racinecurlingclub.com/event/fall-monday-night-doubles/2026-12-21/",
+   "type": "sports",
+   "place": "Racine, WI",
+   "geo": [
+    42.7314,
+    -87.7835
+   ]
   }
  ]
 }
