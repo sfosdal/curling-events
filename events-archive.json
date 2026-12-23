@@ -10915,6 +10915,32 @@
     42.7314,
     -87.7835
    ]
+  },
+  {
+   "venue": "Northeast",
+   "title": "Learn to Curl — Laurel, MD",
+   "date": "2026-12-22",
+   "time": "17:00",
+   "url": "https://curldc.org/",
+   "type": "expo",
+   "place": "Laurel, MD",
+   "geo": [
+    39.0984,
+    -76.8485
+   ]
+  },
+  {
+   "venue": "Granite Curling Club",
+   "title": "Registration Closes for Winter Half Leagues (6 pm)",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "url": "https://calendar.curlingseattle.org/",
+   "type": "community",
+   "place": "Seattle, WA",
+   "geo": [
+    47.7224,
+    -122.3447
+   ]
   }
  ]
 }
