@@ -10941,6 +10941,40 @@
     47.7224,
     -122.3447
    ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "DTCA Club Playdowns Registration Deadline",
+   "date": "2026-12-23",
+   "time": "",
+   "url": "",
+   "type": "sports"
+  },
+  {
+   "venue": "Midwest",
+   "title": "Fall Wednesday Night Veteran-Beginner — Racine, WI",
+   "date": "2026-12-23",
+   "time": "17:30",
+   "url": "https://racinecurlingclub.com/event/fall-wednesday-night-veteran-beginner/2026-12-23/",
+   "type": "expo",
+   "place": "Racine, WI",
+   "geo": [
+    42.7314,
+    -87.7835
+   ]
+  },
+  {
+   "venue": "Midwest",
+   "title": "Loose Ends Pick Up Games — Two Harbors, MN",
+   "date": "2026-12-23",
+   "time": "18:00",
+   "url": "https://twoharborscurling.com/",
+   "type": "community",
+   "place": "Two Harbors, MN",
+   "geo": [
+    47.0257,
+    -91.6731
+   ]
   }
  ]
 }
